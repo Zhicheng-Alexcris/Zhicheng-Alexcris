@@ -17,6 +17,13 @@ This public Python simulation compares a distance-only A* planner with one that 
 
 [Source code and run instructions](https://github.com/Zhicheng-Alexcris/Simulation-of-Communication-Aware-UAV-Path-Planning-Based-on-2D-Grid-Maps)
 
+<details>
+<summary>View the route comparison</summary>
+
+![Default synthetic grid showing the distance-only and communication-aware A* routes](assets/uav-path-comparison.png)
+
+</details>
+
 ### UAV communication security
 
 A DDPG simulation for UAV movement and task-offloading decisions in a wireless network with ground users, base stations, and an intelligent reflecting surface. [Project overview](https://github.com/Zhicheng-Alexcris/UAV-Communication-Security)
