@@ -2,16 +2,11 @@
 
 I study how connected vehicles and UAVs can share limited wireless and computing resources. My work spans V2X and mobile edge computing, multi-agent reinforcement learning, and sensing systems for historic buildings.
 
-[Education](#education) · [Research](#research-experience) · [Publications](#publications) · [Honors](#honors) · [Skills](#technical-skills) · [ORCID](https://orcid.org/0009-0002-5329-4201)
+[Education](#education) · [Research](#research-experience) · [Publications](#publications) · [Honors](#honors) · [Skills](#technical-skills)
 
 ## Education
 
-| University | Degree and academic standing |
-| --- | --- |
-| Zhejiang Gongshang University | BEng in Electronic Information Engineering. **Ranked first in my major.** |
-| University of Sussex | BEng in Robotics and Electrical Engineering. **On track for First-Class Honours.** |
-
-Dual-degree programme, expected to graduate in 2027.
+**University of Sussex** · BEng in Robotics and Electrical Engineering · **Ranked first in my major.**
 
 ## Research experience
 
@@ -32,15 +27,15 @@ A vehicle approaching an urban blind spot needs additional observations in time 
 
 I led an eight-member team that combined UAV imagery and thermal surveys with close-range infrared and ultrasonic inspection. I coordinated data collection, remote processing, and archiving, contributed to the UAV communication and interference-mitigation design, and developed and deployed **AAdLLM**, a DeepSeek-R1-based model for interpreting defects and generating inspection records.
 
-<p><a href="assets/challenge-cup-inspection-workflow.jpg"><img src="assets/challenge-cup-inspection-workflow.jpg" width="760" alt="National finals defense slide showing multisensor data acquisition, analysis, 3D inspection, and AAdLLM report generation"></a></p>
+<p><a href="https://github.com/Zhicheng-Alexcris/Zhicheng-Alexcris/blob/main/assets/challenge-cup-inspection-workflow.jpg"><img src="assets/challenge-cup-inspection-workflow.jpg" width="760" alt="National finals defense slide showing multisensor data acquisition, analysis, 3D inspection, and AAdLLM report generation"></a></p>
 
 *System workflow from slide 6 of our national finals defense.*
 
 The platform stores inspection findings against 3D models of each site. In the two case studies below, the team collected visual, thermal, and other close-range observations, analyzed them in the cloud platform, and generated reports with AAdLLM.
 
-<p><a href="assets/challenge-cup-platform-case-studies.jpg"><img src="assets/challenge-cup-platform-case-studies.jpg" width="740" alt="The project platform displaying site reconstructions and inspection records for Ziyun Temple and Wangdian Granary"></a></p>
+<p><a href="https://github.com/Zhicheng-Alexcris/Zhicheng-Alexcris/blob/main/assets/challenge-cup-platform-case-studies.jpg"><img src="assets/challenge-cup-platform-case-studies.jpg" width="740" alt="The project platform displaying site reconstructions and inspection records for Ziyun Temple and Wangdian Granary"></a></p>
 
-*Inspection platform views for Ziyun Temple (left) and Wangdian Granary (right), from slides 10 and 11. [3D reconstruction detail from slide 8](assets/challenge-cup-3d-reconstruction.jpg).*
+*Inspection platform views for Ziyun Temple (left) and Wangdian Granary (right), from slides 10 and 11. [3D reconstruction detail from slide 8](https://github.com/Zhicheng-Alexcris/Zhicheng-Alexcris/blob/main/assets/challenge-cup-3d-reconstruction.jpg).*
 
 | Reported acquisition reliability | Multimodal processing confidence | Reported archiving accuracy |
 | ---: | ---: | ---: |
@@ -48,36 +43,36 @@ The platform stores inspection findings against 3D models of each site. In the t
 
 The project received the **National First Prize** in the main track of the 19th Challenge Cup, the university’s first win at this level for a science and engineering project in the main competition. [University award announcement](https://youth.zjgsu.edu.cn/2025/1112/c4175a207796/page.htm)
 
-**Shan Jixiang**, former director of the Palace Museum, provided a written recommendation for the project. [Palace Museum](https://www.dpm.org.cn/learing_detail/368426.html)
+**Shan Jixiang**, former director of the Palace Museum, provided a written recommendation for the project.
 
-<p><a href="assets/challenge-cup-shan-jixiang-endorsement.jpg"><img src="assets/challenge-cup-shan-jixiang-endorsement.jpg" width="760" alt="Shan Jixiang and his written recommendation for Jianzhu Shizhe on the national finals defense slide"></a></p>
+<p><a href="https://github.com/Zhicheng-Alexcris/Zhicheng-Alexcris/blob/main/assets/challenge-cup-shan-jixiang-endorsement.jpg"><img src="assets/challenge-cup-shan-jixiang-endorsement.jpg" width="760" alt="Shan Jixiang and his written recommendation for Jianzhu Shizhe on the national finals defense slide"></a></p>
 
 *Project endorsement shown on slide 22 of our Challenge Cup national finals defense.*
 
-[System repository](https://github.com/Zhicheng-Alexcris/JianZhuShiZhe2024) · [AAdLLM](https://github.com/Zhicheng-Alexcris/AAdLLM)
+[AAdLLM project overview](https://github.com/Zhicheng-Alexcris/AAdLLM/blob/main/README.md)
 
 ## Publications
 
 ### Integrated UAV-enabled disaster recovery
 
-Bo Ma, Yujie Feng, Yuxuan Huang, **Zhicheng Shen**, Heng Kuang, and Chuanhuang Li. *Ad Hoc Networks*, vol. 187, article 104181, 2026. [Publisher record](https://doi.org/10.1016/j.adhoc.2026.104181)
+Bo Ma, Yujie Feng, Yuxuan Huang, **Zhicheng Shen**, Heng Kuang, and Chuanhuang Li. *Ad Hoc Networks*, vol. 187, article 104181, 2026. [DBLP record](https://dblp.org/rec/journals/adhoc/MaFHSKL26.html) · DOI `10.1016/j.adhoc.2026.104181`
 
 The study jointly optimizes power, bandwidth, and trajectories for communication and charging UAVs in a post-disaster setting. I contributed MATLAB simulation work to this collaboration.
 
 <p>
-<a href="assets/adhoc-networks-fig3-trajectories.png"><img src="assets/adhoc-networks-fig3-trajectories.png" alt="Published plots of communication and charging UAV trajectories for 240-second and 360-second missions" width="760"></a>
+<a href="https://github.com/Zhicheng-Alexcris/Zhicheng-Alexcris/blob/main/assets/adhoc-networks-fig3-trajectories.png"><img src="assets/adhoc-networks-fig3-trajectories.png" alt="Published plots of communication and charging UAV trajectories for 240-second and 360-second missions" width="760"></a>
 </p>
 
 *Published Fig. 3 from Ma et al. The original 240 s and 360 s trajectory panels are shown side by side.*
 
 ### Cross-layer security for UAV networks
 
-**Zhicheng Shen** and Chenfei Jiao. *IEEE EIECT*, pp. 542–547, 2025. [IEEE Xplore](https://doi.org/10.1109/EIECT68017.2025.11332160)
+**Zhicheng Shen** and Chenfei Jiao. *IEEE EIECT*, pp. 542–547, 2025. DOI `10.1109/EIECT68017.2025.11332160`
 
 In this first-author survey, I examined how learning-based control, reconfigurable surfaces, cooperative jamming, and federated language-model defenses address different security problems. The paper compares the assumptions and deployment costs behind these approaches.
 
 <p>
-<a href="assets/eiect-fig1-network-system.png"><img src="assets/eiect-fig1-network-system.png" alt="Original system illustration from the IEEE survey on cross-layer UAV network security" width="560"></a>
+<a href="https://github.com/Zhicheng-Alexcris/Zhicheng-Alexcris/blob/main/assets/eiect-fig1-network-system.png"><img src="assets/eiect-fig1-network-system.png" alt="Original system illustration from the IEEE survey on cross-layer UAV network security" width="560"></a>
 </p>
 
 *Published Fig. 1. System illustration from Shen and Jiao, IEEE EIECT 2025.*
@@ -85,7 +80,7 @@ In this first-author survey, I examined how learning-based control, reconfigurab
 ## Software and engineering
 
 - **UAV communication security.** Public PyTorch DDPG actor–critic code, a CPU example, and recorded simulation plots. [Code and results](https://github.com/Zhicheng-Alexcris/UAV-Communication-Security)
-- **Communication-aware UAV path planning.** A reproducible Python comparison of distance-only and communication-aware A*. The communication-aware route eliminated 86.7 m of weak-signal travel in the default scenario with a 6.8% increase in path length. [Implementation](https://github.com/Zhicheng-Alexcris/Simulation-of-Communication-Aware-UAV-Path-Planning-Based-on-2D-Grid-Maps) · [Route comparison](assets/uav-path-comparison.png)
+- **Communication-aware UAV path planning.** A reproducible Python comparison of distance-only and communication-aware A*. The communication-aware route eliminated 86.7 m of weak-signal travel in the default scenario with a 6.8% increase in path length. [Implementation](https://github.com/Zhicheng-Alexcris/Simulation-of-Communication-Aware-UAV-Path-Planning-Based-on-2D-Grid-Maps) · [Route comparison](https://github.com/Zhicheng-Alexcris/Zhicheng-Alexcris/blob/main/assets/uav-path-comparison.png)
 - **AI visual algorithm internship, Hangzhou Manniu Network Technology.** I prepared evaluation samples and tested person detection and face recognition for intelligent cameras.
 
 ## Honors
@@ -115,4 +110,4 @@ I have **11 registered software copyrights**, all independently authored. My sof
 | **Traffic and network simulation** | <img src="https://raw.githubusercontent.com/eclipse-sumo/sumo/main/docs/web/docs/images/sumo-logo.svg" width="24" alt=""> SUMO &nbsp; V2X, air-to-ground link and SINR modeling, and mobile edge offloading |
 | **Optimization and scientific writing** | Convex optimization, wireless resource allocation, and <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/latex/latex-original.svg" width="20" alt=""> LaTeX |
 
-<sub>Tool icons from <a href="https://devicon.dev/">Devicon</a> and <a href="https://sumo.dlr.de/">Eclipse SUMO</a>.</sub>
+<sub>Tool icons from <a href="https://devicon.dev/">Devicon</a> and <a href="https://eclipse.dev/sumo/">Eclipse SUMO</a>.</sub>
