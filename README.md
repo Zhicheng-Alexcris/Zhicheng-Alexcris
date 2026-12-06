@@ -8,6 +8,8 @@ I study how connected vehicles and UAVs can share limited wireless and computing
 
 **University of Sussex** · BEng in Robotics and Electrical Engineering · **Ranked first in my major.**
 
+Sussex Artificial Intelligence Institute (Hangzhou)
+
 ## Research experience
 
 ### UAV-assisted edge computing for connected vehicles
