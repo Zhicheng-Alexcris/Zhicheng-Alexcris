@@ -48,7 +48,11 @@ The platform stores inspection findings against 3D models of each site. In the t
 
 The project received the **National First Prize** in the main track of the 19th Challenge Cup, the university’s first win at this level for a science and engineering project in the main competition. [University award announcement](https://youth.zjgsu.edu.cn/2025/1112/c4175a207796/page.htm)
 
-**Shan Jixiang**, former director of the Palace Museum, provided a written recommendation for the project. The recommendation appears on slide 22 of the national finals defense. [Palace Museum](https://www.dpm.org.cn/learing_detail/368426.html)
+**Shan Jixiang**, former director of the Palace Museum, provided a written recommendation for the project. [Palace Museum](https://www.dpm.org.cn/learing_detail/368426.html)
+
+<p><a href="assets/challenge-cup-shan-jixiang-endorsement.jpg"><img src="assets/challenge-cup-shan-jixiang-endorsement.jpg" width="760" alt="Shan Jixiang and his written recommendation for Jianzhu Shizhe on the national finals defense slide"></a></p>
+
+*Project endorsement shown on slide 22 of our Challenge Cup national finals defense.*
 
 [System repository](https://github.com/Zhicheng-Alexcris/JianZhuShiZhe2024) · [AAdLLM](https://github.com/Zhicheng-Alexcris/AAdLLM)
 
